@@ -1,5 +1,50 @@
 
+# Ashraf Hebish
 
+**Aspiring AI & Data Scientist** · AI & Data Science student at Horus University, Egypt
+
+I turn raw data into clear answers: I write the analysis in Python, build the statistics and numerical methods from first principles, then ship the result as a web app anyone can open.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F6FEB?style=for-the-badge&logo=githubpages&logoColor=white)](https://ashrafhebish.github.io/New-portfolio-final/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ashraf-hebish-b16370360)
+[![Email](https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ashrafhebish23@gmail.com)
+[![CV](https://img.shields.io/badge/CV-30363D?style=for-the-badge)](https://ashrafhebish.github.io/New-portfolio-final/Ashraf_Hebish_CV.pdf)
+
+## Featured projects
+
+### Statistical Analysis Pipeline
+Upload any CSV and get a 12-phase analysis, from cleaning to conclusions. Confidence intervals, t-test and ANOVA are written by hand, without SciPy.
+
+`Python` `JavaScript` `Statistics` · [Live demo](https://ashrafhebish.github.io/The-healthcare-project/) · [Code](https://github.com/ashrafhebish/The-healthcare-project)
+
+### Smart Regression System
+Train simple or multiple linear regression on a house-price sample or your own CSV, then explore R², RMSE, MAE and residual plots.
+
+`Machine Learning` `JavaScript` · [Live demo](https://ashrafhebish666-ui.github.io/Regression-/) · [Code](https://github.com/ashrafhebish666-ui/Regression-)
+
+### Smart Budget
+Splits monthly income into needs, wants and savings, then compares the plan with actual spending. Works offline.
+
+`Python` `JavaScript` · [Live demo](https://ashrafhebish.github.io/Smart-budget/) · [Code](https://github.com/ashrafhebish/Smart-budget)
+
+### Numerical Methods Lab
+Six numerical methods with live convergence charts. A university team project that I presented at the Faculty of AI competition.
+
+`JavaScript` `Chart.js` · [Live demo](https://ashrafhebish.github.io/New-portfolio-final/numerical-methods-lab.html)
+
+## Skills
+
+| Area | Tools and topics |
+| --- | --- |
+| **Languages** | Python, JavaScript, Java, HTML, CSS |
+| **Data analysis** | Data cleaning, descriptive statistics, hypothesis testing, ANOVA, Power BI |
+| **Machine learning** | Linear regression, model evaluation, residual analysis |
+| **Tools** | Git, GitHub Pages, Chart.js |
+
+## Education
+
+- **B.Sc. in AI & Data Science**, Horus University, 2024–2028 (expected)
+- **Diploma in AI & Data Science**, Arabian Academy, 2026, graded Excellent
 <!--
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/14qBAxv32zK/?mibextid=wwXIfr) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ashraf-hebish-b16370360) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@Ashraf hebish) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Ashrafhebish11@gmail.com) 
