@@ -1,79 +1,33 @@
-<p align="center">
-  <a href="https://ashrafhebish.github.io/New-portfolio-final/"><img src="./banner.svg" width="100%" alt="Ashraf Hebish, Aspiring AI & Data Scientist"></a>
-</p>
+<a href="https://ashrafhebish.github.io/New-portfolio-final/"><img src="./hero.svg" width="100%" alt="Ashraf Hebish, Aspiring AI & Data Scientist"></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=B8862F&center=true&vCenter=true&width=520&height=44&lines=Data+analysis+in+Python;Statistics+from+first+principles;Machine+learning+models;Web+apps+anyone+can+open" alt="Data analysis, statistics, machine learning and web apps">
-</p>
+I'm an AI & Data Science student at **Horus University, Egypt**. I analyse data in Python, build the statistics and numerical methods myself, and turn the result into web apps anyone can open.
 
-<p align="center">
-  <a href="https://ashrafhebish.github.io/New-portfolio-final/"><img src="https://img.shields.io/badge/Portfolio-B8862F?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/ashraf-hebish-b16370360"><img src="https://img.shields.io/badge/LinkedIn-121A26?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:ashrafhebish23@gmail.com"><img src="https://img.shields.io/badge/Email-121A26?style=for-the-badge" alt="Email"></a>
-  <a href="https://ashrafhebish.github.io/New-portfolio-final/Ashraf_Hebish_CV.pdf"><img src="https://img.shields.io/badge/CV-121A26?style=for-the-badge" alt="CV"></a>
-</p>
+**[Portfolio](https://ashrafhebish.github.io/New-portfolio-final/)** &nbsp;·&nbsp; **[CV](https://ashrafhebish.github.io/New-portfolio-final/Ashraf_Hebish_CV.pdf)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/ashraf-hebish-b16370360)** &nbsp;·&nbsp; **[Email](mailto:ashrafhebish23@gmail.com)**
 
-## About
+## Projects
 
-```python
-ashraf = {
-  "study": "AI & Data Science",
-  "at": "Horus University",
-  "focus": ["data", "ML"],
-  "builds": "data web apps",
-}
-```
+<a href="https://ashrafhebish.github.io/The-healthcare-project/"><img src="./card-statistics.svg" width="100%" alt="Statistical Pipeline: 12 phases from raw CSV to conclusions, without SciPy"></a>
 
-## Featured projects
+**[Live demo](https://ashrafhebish.github.io/The-healthcare-project/)** &nbsp;·&nbsp; [Code](https://github.com/ashrafhebish/The-healthcare-project) &nbsp;·&nbsp; Python, JavaScript
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Statistical Pipeline</h3>
-      <p>Takes any CSV through 12 phases. Confidence intervals, t-test and ANOVA are written by hand, without SciPy.</p>
-      <p><code>Python</code> <code>JavaScript</code></p>
-      <p><a href="https://ashrafhebish.github.io/The-healthcare-project/"><img src="https://img.shields.io/badge/Live_demo-B8862F?style=flat-square" alt="Live demo"></a> <a href="https://github.com/ashrafhebish/The-healthcare-project"><img src="https://img.shields.io/badge/Code-121A26?style=flat-square" alt="Code"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Smart Regression</h3>
-      <p>Trains linear regression on house prices or your own CSV, and reports R², RMSE, MAE and residuals.</p>
-      <p><code>ML</code> <code>JavaScript</code></p>
-      <p><a href="https://ashrafhebish666-ui.github.io/Regression-/"><img src="https://img.shields.io/badge/Live_demo-B8862F?style=flat-square" alt="Live demo"></a> <a href="https://github.com/ashrafhebish666-ui/Regression-"><img src="https://img.shields.io/badge/Code-121A26?style=flat-square" alt="Code"></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Smart Budget</h3>
-      <p>Splits a monthly income by 50/30/20 or custom ratios, then compares the plan with real spending.</p>
-      <p><code>Python</code> <code>JavaScript</code></p>
-      <p><a href="https://ashrafhebish.github.io/Smart-budget/"><img src="https://img.shields.io/badge/Live_demo-B8862F?style=flat-square" alt="Live demo"></a> <a href="https://github.com/ashrafhebish/Smart-budget"><img src="https://img.shields.io/badge/Code-121A26?style=flat-square" alt="Code"></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Numerical Methods Lab</h3>
-      <p>Six methods with live convergence charts. A team project I presented at the Faculty of AI competition.</p>
-      <p><code>JavaScript</code> <code>Chart.js</code></p>
-      <p><a href="https://ashrafhebish.github.io/New-portfolio-final/numerical-methods-lab.html"><img src="https://img.shields.io/badge/Live_demo-B8862F?style=flat-square" alt="Live demo"></a></p>
-    </td>
-  </tr>
-</table>
+<a href="https://ashrafhebish666-ui.github.io/Regression-/"><img src="./card-regression.svg" width="100%" alt="Smart Regression: predicts house prices and shows every residual"></a>
 
-## Toolbox
+**[Live demo](https://ashrafhebish666-ui.github.io/Regression-/)** &nbsp;·&nbsp; [Code](https://github.com/ashrafhebish666-ui/Regression-) &nbsp;·&nbsp; Machine learning, JavaScript
 
-<p>
-  <img src="https://skillicons.dev/icons?i=py,js,java,html,css,git,github&theme=dark" alt="Python, JavaScript, Java, HTML, CSS, Git, GitHub">
-</p>
+<a href="https://ashrafhebish.github.io/Smart-budget/"><img src="./card-budget.svg" width="100%" alt="Smart Budget: splits an income, then checks the plan against spending"></a>
 
-![pandas](https://img.shields.io/badge/pandas-121A26?style=for-the-badge&logo=pandas&logoColor=D9B36C)
-![NumPy](https://img.shields.io/badge/NumPy-121A26?style=for-the-badge&logo=numpy&logoColor=D9B36C)
-![Chart.js](https://img.shields.io/badge/Chart.js-121A26?style=for-the-badge&logo=chartdotjs&logoColor=D9B36C)
+**[Live demo](https://ashrafhebish.github.io/Smart-budget/)** &nbsp;·&nbsp; [Code](https://github.com/ashrafhebish/Smart-budget) &nbsp;·&nbsp; Python, JavaScript
 
-**Statistics:** hypothesis testing, confidence intervals, ANOVA<br>
-**Machine learning:** linear regression, model evaluation, residual analysis
+<a href="https://ashrafhebish.github.io/New-portfolio-final/numerical-methods-lab.html"><img src="./card-numerical.svg" width="100%" alt="Numerical Methods Lab: six methods closing in on the answer, step by step"></a>
+
+**[Live demo](https://ashrafhebish.github.io/New-portfolio-final/numerical-methods-lab.html)** &nbsp;·&nbsp; University team project, presented at the Faculty of AI competition, May 2026
+
+## Tools
+
+<img src="./stack.svg" width="100%" alt="Python, pandas, NumPy, JavaScript, Chart.js, Java, HTML, Git">
 
 ## Education
 
-**B.Sc. in AI & Data Science**, Horus University<br>
-<code>2024–2028 (expected)</code>
+**B.Sc. in AI & Data Science**, Horus University, 2024–2028 (expected)
 
-**Diploma in AI & Data Science**, Arabian Academy<br>
-<code>2026, graded Excellent</code>
+**Diploma in AI & Data Science**, Arabian Academy, 2026, graded Excellent
